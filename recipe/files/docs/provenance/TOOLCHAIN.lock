@@ -52,7 +52,7 @@
     }
   ],
   "build_method": "source-rebuild-go",
-  "chain_id": 1205,
+  "chain_id": 1403,
   "dep_bumps": [
     {
       "module": "github.com/go-jose/go-jose/v4",
@@ -83,7 +83,7 @@
       "role": "offline_builder"
     },
     {
-      "digest": "sha256:9c7f200c07e3d4a03e7249d2c16bf66a51120fb876aa2242cf31451412543289",
+      "digest": "sha256:261d8cb462e9e7dba34577fd5e443220b1d9cc650157958bbab4523a5c5124e2",
       "ref": "ubuntu:24.04",
       "role": "base"
     }
@@ -105,16 +105,16 @@
       "GOTOOLCHAIN": "local"
     },
     "builder_image": "golang:1.26.11-bookworm",
-    "commit": "634964f9567675883abf003393e9cd1cafcc584e",
-    "commit_epoch": 1794959959,
+    "commit": "8ee7c07863ad0692dea3cc149d2a0d2279e5a330",
+    "commit_epoch": 1796052795,
     "go_module_root": "github.com/grafana/mimir",
     "go_version_required": "1.26.11",
-    "ref": "mimir-3.2.6",
+    "ref": "mimir-3.2.7",
     "repo": "https://github.com/grafana/mimir",
-    "source_date_epoch": 1795446614,
+    "source_date_epoch": 1796190919,
     "source_date_epoch_basis": "release-cut",
-    "source_date_epoch_provenance": "the time release 3.2.6-CE-ubuntu24.04-r1 was cut (2026-11-23T15:10:14Z), by scripts/retarget.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 634964f95676, dated 2026-11-17T23:59:19Z (source.commit_epoch).",
+    "source_date_epoch_provenance": "the time release 3.2.7-CE-ubuntu24.04-r1 was cut (2026-12-02T05:55:19Z), by scripts/retarget.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 8ee7c07863ad, dated 2026-11-30T15:33:15Z (source.commit_epoch).",
     "vendor_committed": true
   },
-  "version": "3.2.6"
+  "version": "3.2.7"
 }

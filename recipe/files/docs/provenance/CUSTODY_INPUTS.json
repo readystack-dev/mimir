@@ -2,8 +2,8 @@
   "schema": "kitforge.custody_inputs.v1",
   "slug": "mimir",
   "repo": "https://github.com/grafana/mimir",
-  "ref": "mimir-3.2.6",
-  "commit": "634964f9567675883abf003393e9cd1cafcc584e",
+  "ref": "mimir-3.2.7",
+  "commit": "8ee7c07863ad0692dea3cc149d2a0d2279e5a330",
   "edition": "CE",
   "ce_audit": {
     "ce_only": true,
