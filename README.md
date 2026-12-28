@@ -2,17 +2,15 @@
 
 **Stable, Open-source Releases, Automated** · [readystack.dev](https://readystack.dev)
 
-[![Docker Hub](https://img.shields.io/badge/Docker%20Hub-readystack%2Fmimir-2496ED?logo=docker&logoColor=white)](https://hub.docker.com/r/readystack/mimir) [![Docker pulls](https://img.shields.io/docker/pulls/readystack/mimir)](https://hub.docker.com/r/readystack/mimir) [![Grade at release](https://img.shields.io/badge/grade%20at%20release-A%20%2894%25%29-2ea44f)](https://readystack.dev/products/mimir) [![Signed: cosign](https://img.shields.io/badge/signed-cosign-2ea44f)](https://readystack.dev/keys/cosign.pub) ![SBOM: SPDX](https://img.shields.io/badge/SBOM-SPDX-2ea44f) ![Provenance: SLSA v1](https://img.shields.io/badge/provenance-SLSA%20v1-2ea44f) ![Offline rebuild: verified](https://img.shields.io/badge/offline%20rebuild-verified-2ea44f)
+[![Docker Hub](https://img.shields.io/badge/Docker%20Hub-readystack%2Fmimir-2496ED?logo=docker&logoColor=white)](https://hub.docker.com/r/readystack/mimir) [![Docker pulls](https://img.shields.io/docker/pulls/readystack/mimir)](https://hub.docker.com/r/readystack/mimir)
 
 # Mimir: ReadyStack build kit
 
-The offline build kit for the Docker image `readystack/mimir:3.2.7-CE-ubuntu24.04-r1`. It holds what the image is built from (upstream source, base images, toolchain, pinned dependencies) and the documents, so the image can be rebuilt with no network access (`docker build --network=none`).
+The offline build kit for the Docker image `readystack/mimir:3.2.7-CE-ubuntu24.04-r2`. It holds what the image is built from (upstream source, base images, toolchain, pinned dependencies) and the documents, so the image can be rebuilt with no network access (`docker build --network=none`).
 
-- Release: [3.2.7-CE-ubuntu24.04-r1](https://github.com/readystack-dev/mimir/releases/tag/3.2.7-CE-ubuntu24.04-r1)
-- Image: [`docker.io/readystack/mimir:3.2.7-CE-ubuntu24.04-r1`](https://hub.docker.com/r/readystack/mimir/tags), manifest digest `sha256:7c08c31a36835dac1059ece99589dff992d5face91566fa73de0ca799a80046e`
+- Release: [3.2.7-CE-ubuntu24.04-r2](https://github.com/readystack-dev/mimir/releases/tag/3.2.7-CE-ubuntu24.04-r2)
+- Image: [`docker.io/readystack/mimir:3.2.7-CE-ubuntu24.04-r2`](https://hub.docker.com/r/readystack/mimir/tags), manifest digest `sha256:393f88e93d79647f3783c0c5b7fb7f87cd8f3c55dbde652bb06f0911156d2d9f`
 - Product page: https://readystack.dev/products/mimir
-- Source and build recipe: https://readystack.dev/products/mimir/recipe
-- Build trail: https://readystack.dev/products/mimir/trail/3.2.7-CE-ubuntu24.04-r1
 - Defects: this repository's Issues (defects recorded from 25 November 2026 on) and https://readystack.dev/defects.html?product=mimir
 
 ## The image
@@ -29,23 +27,11 @@ A typical use: A company runs a Prometheus server in each of its clusters, each 
 
 From the upstream project's own description: https://github.com/grafana/mimir, https://grafana.com/docs/mimir/latest/.
 
-## This release
-
-- Docker Scout policy grade at release: **A** (94%), graded 2026-12-03 with `docker scout policy` (CLI 1.26.0, docker-default configuration).
-  - Docker Scout counts 10 packages with copyleft licences (GPL, LGPL, MPL), all of them operating-system packages (it counts only packages whose licence it can read; the SBOM lists every component).
-- Signed with ReadyStack's release key (fingerprint `04daa92344a52dbc`): https://readystack.dev/keys/cosign.pub.
-- Runs as a non-root user (`mimir`).
-- Attestations on the image: an SPDX SBOM and SLSA provenance v1.
-- Rebuilt from this kit with network egress blocked on 2026-12-03; the rebuilt image digest is the published one.
-- Base: Ubuntu 24.04.
-
-The current grade, measured again every day, is on https://readystack.dev/products/mimir.
-
 Mimir is distributed under its upstream licence (AGPL-3.0-only); the kit contains upstream's source under that licence, and each vendored component under its own.
 
 ## Download
 
-From the [3.2.7-CE-ubuntu24.04-r1 release](https://github.com/readystack-dev/mimir/releases/tag/3.2.7-CE-ubuntu24.04-r1): `ReadyStack-mimir-3.2.7-CE-ubuntu24.04-r1.tar.gz` (499.7 MB), SHA-256 `72d430ca4d8f691473569a88910159e4bd2bae0b48e31cd8fd3862b68c5aeafc`.
+From the [3.2.7-CE-ubuntu24.04-r2 release](https://github.com/readystack-dev/mimir/releases/tag/3.2.7-CE-ubuntu24.04-r2): `ReadyStack-mimir-3.2.7-CE-ubuntu24.04-r2.tar.gz` (500.0 MB), SHA-256 `3bec2df96b74b0ab98f34669b447ef03777d27d956939cd279ccae7ff6cb4489`.
 
 ```sh
 sha256sum --check --ignore-missing SHA256SUMS
@@ -57,18 +43,18 @@ The rebuild statement is signed with the ReadyStack release key. Check the signa
 
 ```sh
 cosign verify-blob --key https://readystack.dev/keys/cosign.pub \
-  --bundle ReadyStack-mimir-3.2.7-CE-ubuntu24.04-r1.rebuild.json.sigstore ReadyStack-mimir-3.2.7-CE-ubuntu24.04-r1.rebuild.json
+  --bundle ReadyStack-mimir-3.2.7-CE-ubuntu24.04-r2.rebuild.json.sigstore ReadyStack-mimir-3.2.7-CE-ubuntu24.04-r2.rebuild.json
 ```
 
 Unpack with `-p` so file modes are kept, then follow the kit's own README.md and docs/REBUILD.md:
 
 ```sh
-tar -xpzf ReadyStack-mimir-3.2.7-CE-ubuntu24.04-r1.tar.gz
-cd 3.2.7-CE-ubuntu24.04-r1
+tar -xpzf ReadyStack-mimir-3.2.7-CE-ubuntu24.04-r2.tar.gz
+cd 3.2.7-CE-ubuntu24.04-r2
 less README.md docs/REBUILD.md
 ```
 
-The build trail (`ReadyStack-mimir-3.2.7-CE-ubuntu24.04-r1.trail.json`, signed the same way, and its Markdown copy) records how this release was built and checked.
+The build trail (`ReadyStack-mimir-3.2.7-CE-ubuntu24.04-r2.trail.json`, signed the same way, and its Markdown copy) records how this release was built and checked.
 
 ## This repository
 

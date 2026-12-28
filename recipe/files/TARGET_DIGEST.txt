@@ -1,6 +1,6 @@
-image_manifest_digest=sha256:7c08c31a36835dac1059ece99589dff992d5face91566fa73de0ca799a80046e
-config_digest=sha256:a6b4427d67890b9890a03fe8c202236dc6944a5f724b4395f249bf7442c7f56c
-tag=readystack/mimir:3.2.7-CE-ubuntu24.04-r1
+image_manifest_digest=sha256:d6f94cdc0973dfad094af72c6801aa1c19a08fed7131ca9d69d2c1fc930aee73
+config_digest=sha256:7cd5fdd39bab6f6397f606d651e40f42766c6da3706bc7f70a814ce05693f815
+tag=readystack/mimir:3.2.7-CE-ubuntu24.04-r2
 probe_port=8080
 probe_path=/ready
 probe_timeout=180

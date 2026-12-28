@@ -14,6 +14,16 @@
       "min_version": "10.42-4ubuntu2.2",
       "package": "libpcre2-8-0",
       "reason": "CVE-2026-103111, CVE-2026-86145, CVE-2026-89156, CVE-2026-89157 \u2026: libpcre2-8-0 10.42-4ubuntu2.1 -> 10.42-4ubuntu2.2"
+    },
+    {
+      "min_version": "2.39-0ubuntu8.14",
+      "package": "libc6",
+      "reason": "CVE-2026-100290, CVE-2026-115819, CVE-2026-121758, CVE-2026-124024 \u2026: libc6 2.39-0ubuntu8.12 -> 2.39-0ubuntu8.14"
+    },
+    {
+      "min_version": "1.35+dfsg-3ubuntu0.5",
+      "package": "tar",
+      "reason": "CVE-2026-18477, CVE-2026-18508: tar 1.35+dfsg-3ubuntu0.4 -> 1.35+dfsg-3ubuntu0.5"
     }
   ],
   "binaries_from_component_images": [],
@@ -52,7 +62,7 @@
     }
   ],
   "build_method": "source-rebuild-go",
-  "chain_id": 1403,
+  "chain_id": 1798,
   "dep_bumps": [
     {
       "module": "github.com/go-jose/go-jose/v4",
@@ -61,8 +71,8 @@
     },
     {
       "module": "golang.org/x/net",
-      "to": "v0.62.0",
-      "why": "GO-2026-6860, GO-2026-6866: golang.org/x/net v0.60.0 -> 0.62.0"
+      "to": "v0.64.0",
+      "why": "GO-2026-7051, GO-2026-7052: golang.org/x/net v0.62.0 -> 0.64.0 (was v0.62.0)"
     },
     {
       "module": "github.com/klauspost/compress",
@@ -73,17 +83,17 @@
   "expected_residuals": [],
   "images": [
     {
-      "digest": "sha256:dc40a13b61304647ed7e5d581d246b86413dfc29d63c6d018310feb93cd98fc0",
-      "ref": "golang:1.26.11-bookworm",
+      "digest": "sha256:3b99e9aac875be108f84977411858dff8155b1ee26f154a4c025139f7b3353ff",
+      "ref": "golang:1.26.12-bookworm",
       "role": "builder"
     },
     {
-      "digest": "sha256:dc40a13b61304647ed7e5d581d246b86413dfc29d63c6d018310feb93cd98fc0",
-      "ref": "golang:1.26.11-bookworm",
+      "digest": "sha256:3b99e9aac875be108f84977411858dff8155b1ee26f154a4c025139f7b3353ff",
+      "ref": "golang:1.26.12-bookworm",
       "role": "offline_builder"
     },
     {
-      "digest": "sha256:261d8cb462e9e7dba34577fd5e443220b1d9cc650157958bbab4523a5c5124e2",
+      "digest": "sha256:71ce974fca8456629225ce15108a7d8907a5a24da3afc1d45936d043dbf0d8eb",
       "ref": "ubuntu:24.04",
       "role": "base"
     }
@@ -104,16 +114,16 @@
       "GOFLAGS": "-mod=vendor",
       "GOTOOLCHAIN": "local"
     },
-    "builder_image": "golang:1.26.11-bookworm",
+    "builder_image": "golang:1.26.12-bookworm",
     "commit": "8ee7c07863ad0692dea3cc149d2a0d2279e5a330",
     "commit_epoch": 1796052795,
     "go_module_root": "github.com/grafana/mimir",
     "go_version_required": "1.26.11",
     "ref": "mimir-3.2.7",
     "repo": "https://github.com/grafana/mimir",
-    "source_date_epoch": 1796190919,
+    "source_date_epoch": 1796840631,
     "source_date_epoch_basis": "release-cut",
-    "source_date_epoch_provenance": "the time release 3.2.7-CE-ubuntu24.04-r1 was cut (2026-12-02T05:55:19Z), by scripts/retarget.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 8ee7c07863ad, dated 2026-11-30T15:33:15Z (source.commit_epoch).",
+    "source_date_epoch_provenance": "the time release 3.2.7-CE-ubuntu24.04-r2 was cut (2026-12-09T18:23:51Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 8ee7c07863ad, dated 2026-11-30T15:33:15Z (source.commit_epoch).",
     "vendor_committed": true
   },
   "version": "3.2.7"

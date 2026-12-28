@@ -1,14 +1,14 @@
 {
   "bases": [
     {
-      "digest": "sha256:79ecd0a7157c7a4cf3b281ced8465350591bf54fedab540e75374a003e1fde7e",
-      "layout": "bases/golang_1.26.11-bookworm_dc40a13b6130.oci",
-      "ref": "golang:1.26.11-bookworm@sha256:dc40a13b61304647ed7e5d581d246b86413dfc29d63c6d018310feb93cd98fc0"
+      "digest": "sha256:e3f6547f673c938b5f12db74f18a76c619f4c424cdd2939a56fd8b49d18e169c",
+      "layout": "bases/golang_1.26.12-bookworm_3b99e9aac875.oci",
+      "ref": "golang:1.26.12-bookworm@sha256:3b99e9aac875be108f84977411858dff8155b1ee26f154a4c025139f7b3353ff"
     },
     {
-      "digest": "sha256:b7521181b30c566b297c6b60a0a59124213353c05552c67c76285ffef2866486",
-      "layout": "bases/ubuntu_24.04_261d8cb462e9.oci",
-      "ref": "ubuntu:24.04@sha256:261d8cb462e9e7dba34577fd5e443220b1d9cc650157958bbab4523a5c5124e2"
+      "digest": "sha256:2cdbdced2e493da98397988c0b9d4da21e8d4e4294a9bda51ee17d2df95e246a",
+      "layout": "bases/ubuntu_24.04_71ce974fca84.oci",
+      "ref": "ubuntu:24.04@sha256:71ce974fca8456629225ce15108a7d8907a5a24da3afc1d45936d043dbf0d8eb"
     }
   ],
   "engine": {
@@ -21,8 +21,8 @@
     "context": ".",
     "dockerfile": "Dockerfile.offline.pinned",
     "mtime_policy": "clamp",
-    "source_date_epoch": 1796190919,
-    "tree_hash": "sha256:f4a5df2650324ab30132c851f93a71d63b111ceaa3c964cc80aef3cf3ba87994"
+    "source_date_epoch": 1796840631,
+    "tree_hash": "sha256:296b8252145372f752b308a95db0919f5e0acb5b3c5a65cf5034800bbda79cd7"
   },
   "probe": {
     "http_path": "/ready",
@@ -31,8 +31,8 @@
   },
   "schema": "readystack-rebuild-bundle/v0.1",
   "subject": {
-    "config_digest": "sha256:a6b4427d67890b9890a03fe8c202236dc6944a5f724b4395f249bf7442c7f56c",
-    "image_manifest_digest": "sha256:7c08c31a36835dac1059ece99589dff992d5face91566fa73de0ca799a80046e",
-    "name": "docker.io/readystack/mimir:3.2.7-CE-ubuntu24.04-r1"
+    "config_digest": "sha256:7cd5fdd39bab6f6397f606d651e40f42766c6da3706bc7f70a814ce05693f815",
+    "image_manifest_digest": "sha256:d6f94cdc0973dfad094af72c6801aa1c19a08fed7131ca9d69d2c1fc930aee73",
+    "name": "docker.io/readystack/mimir:3.2.7-CE-ubuntu24.04-r2"
   }
 }
